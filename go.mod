@@ -2,7 +2,7 @@ module github.com/harveysandiego/dirigera-air-sensor-dashboard
 
 go 1.25.0
 
-require github.com/charmbracelet/log v1.0.0
+require github.com/charmbracelet/log v1.0.1
 
 require (
 	github.com/charmbracelet/colorprofile v0.2.3-0.20250311203215-f60798e515dc // indirect
